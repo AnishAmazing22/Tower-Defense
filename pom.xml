@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>Tower_Defense</artifactId>
+    <artifactId>Tower-Defense</artifactId>
     <version>1.0-SNAPSHOT</version>
     <name>Tower_Defense</name>
 
